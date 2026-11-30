@@ -44,7 +44,7 @@ date: ''
     <b>Dec 29, 2024</b>
   </div>
   <div class="right">
-    <p>Recommended as an <i>Outstanding Graduate of the 2025 Class at DUT</i> and an <i>Outstanding Graduate of the 2025 Class of Liaoning Province</i>.</p>
+    <p>Rated as the <i>Outstanding Graduate of Liaoning Province</i>.</p>
   </div>
 </article>
 

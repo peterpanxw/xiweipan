@@ -23,7 +23,7 @@ Our focus here revolves around ***how* can a spatially varying microstructure (S
 ## Generation of Periodic Structures
 As is indicated by the name, the key to generate a periodic structure lies in the description of a (micro) representative cell. So, we first talk about the generation of a unit cell.
 ### Topology Description Function (TDF)
-A TDF refers to an *implicit* way to describe the configuration geometry. <font color=RoyalBlue>Positions occupied by (one) solid material are assigned with positive TDF values; while in regions occupied by air or the other kind of material, TDF gets negative.</font>
+A TDF refers to an *implicit* way to describe the configuration geometry. Positions occupied by (one) solid material are assigned with positive TDF values; while in regions occupied by air or the other kind of material, TDF gets negative.
 `$$\phi(\pmb{x})\left\{\begin{aligned}&\geq 0,\quad \pmb{x}\in\mathrm{\Omega}^\mathrm{s};\\
 &<0,\quad \pmb{x}\in\mathrm{\Omega}\backslash\mathrm{\Omega}^\mathrm{s},\end{aligned}\right. \tag{1} \label{eq1}$$`
 where the superscript "s" is used to denote the "solid" part of the configuration. Fig. 1 shows the plot of microscopic unit cells with three different geometries generated based on TDF.

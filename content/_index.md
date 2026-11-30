@@ -4,7 +4,7 @@ title: Home
 
 {{<figure src="/figures/Xiwei_Portrait.JPG" title="Me at Mt. Rainier, Autumn 2026 (Courtesy of Jiayi)" width="240">}}
 
-<p class="serif"><font size="6">Hi There!</font></p>
+<p><font size="6">Hi There!</font></p>
 
 My name is **Xiwei (Peter) Pan**, originally from the historic city of [Yangzhou](https://en.wikipedia.org/wiki/Yangzhou), China. I am a second-year Ph.D. student at [Princeton University](https://www.princeton.edu/), advised by Prof. [Liuchi Li](https://liuchili.cee.princeton.edu/). My research interests lie in multibody contact and friction, nonlinear problems, asymptotic analysis, plate and shell theories, and the application of machine learning methods to these areas.
 
@@ -53,7 +53,7 @@ Outside of research, I enjoy playing (table) tennis, swimming, photography, and 
               <p>Dec 29, 2024</p>
           </div>
           <div class="item-content">
-              <p>Recommended as an <i>Outstanding Graduate of the 2025 Class at DUT</i> and an <i>Outstanding Graduate of the 2025 Class of Liaoning Province</i>.</p>
+              <p>Rated as the <i>Outstanding Graduate of Liaoning Province</i>.</p>
          </div>
       </div>
   </div>
